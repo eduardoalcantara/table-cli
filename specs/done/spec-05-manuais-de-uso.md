@@ -8,7 +8,7 @@ Redigir os manuais canônicos e exaustivos de uso do utilitário `table-cli` ap�
 
 - Relação com `spec-root.md`: cumpre o princípio fundacional de repositório documentado e operação sem ambiguidade.
 - Specs anteriores:
-  - `specs/to-do/spec-01-estrutura-base-core.md` (concluída)
+  - `specs/done/spec-01-estrutura-base-core.md` (concluída)
   - `specs/done/spec-02-parsers-e-renderizador.md` (concluída)
   - `specs/done/spec-03-cli-e-servidor-mcp.md` (concluída)
   - `specs/done/spec-04-scripts-produto-e-validacao.md` (concluída e testada)
@@ -58,11 +58,11 @@ Dois manuais completos, detalhados e autoexplicativos em `docs/` (`MANUAL_USUARI
 
 ## Critérios de aceite
 
-- [ ] Arquivo `docs/MANUAL_USUARIO.md` criado cobrindo todos os parâmetros da CLI, cores, alinhamentos, quebra de linha, pipes e configuração persistente.
-- [ ] Arquivo `docs/MANUAL_AGENTE_MCP.md` criado cobrindo setup MCP, schema de ferramentas, protocolo JSON-RPC e boas práticas para agentes.
-- [ ] Exemplos e snippets testados e correspondentes ao binário final.
-- [ ] `docs/readme.md` e `readme.md` atualizados referenciando os novos manuais.
-- [ ] Documentação de progresso atualizada em `status.md` e `timeline.md`.
+- [x] Arquivo `docs/MANUAL_USUARIO.md` criado cobrindo todos os parâmetros da CLI, cores, alinhamentos, quebra de linha, pipes e configuração persistente.
+- [x] Arquivo `docs/MANUAL_AGENTE_MCP.md` criado cobrindo setup MCP, schema de ferramentas, protocolo JSON-RPC e boas práticas para agentes.
+- [x] Exemplos e snippets testados e correspondentes ao binário final.
+- [x] `docs/readme.md` e `readme.md` atualizados referenciando os novos manuais.
+- [x] Documentação de progresso atualizada em `status.md` e `timeline.md`.
 
 ## Impacto
 
@@ -81,8 +81,8 @@ Dois manuais completos, detalhados e autoexplicativos em `docs/` (`MANUAL_USUARI
 
 ## Validações
 
-- [ ] Revisão textual garantindo clareza e precisão técnica.
-- [ ] Execução dos exemplos do manual no terminal e conferência das saídas esperadas.
+- [x] Revisão textual garantindo clareza e precisão técnica.
+- [x] Execução dos exemplos do manual no terminal e conferência das saídas esperadas.
 
 ## Riscos
 

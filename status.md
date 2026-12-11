@@ -6,7 +6,7 @@
 
 ## Resumo do estado atual
 
-Etapa 4 concluída. Os scripts de build, teste e instalação estão em `core/scripts/`. No Windows, build, teste, instalação reversível e a árvore mínima passaram. A `spec-04-scripts-produto-e-validacao.md` foi movida para `specs/done/`. Próxima etapa: `specs/to-do/spec-05-manuais-de-uso.md`.
+Etapa 5 concluída. Os manuais do usuário e do agente estão em `docs/MANUAL_USUARIO.md` e `docs/MANUAL_AGENTE_MCP.md`. Os exemplos foram conferidos no binário release `0.1.0`. A `spec-05-manuais-de-uso.md` foi movida para `specs/done/`. O ciclo das specs 01 a 05 está concluído.
 
 ## Tarefas concluídas
 
@@ -38,10 +38,13 @@ Etapa 4 concluída. Os scripts de build, teste e instalação estão em `core/sc
   - `build`, `test` e `install` em PowerShell e Bash, com `--quiet`, `--force`, `--log` e `--uninstall`.
   - Fixtures em `core/tests/fixtures/` e relatório em `reports/2026-12-11-spec-04-validacao.md`.
   - `validate-structure.ps1` aprovado, com 59 itens.
+- **Implementação completa da Spec 05 (`specs/done/spec-05-manuais-de-uso.md`)**:
+  - `docs/MANUAL_USUARIO.md` com CLI, instalação, layout, cores, margens e configuração.
+  - `docs/MANUAL_AGENTE_MCP.md` com stdio, schema de `format_table` e a troca JSON-RPC testada.
 
 ## Tarefas pendentes
 
-- Executar a redação dos manuais conforme `specs/to-do/spec-05-manuais-de-uso.md`.
+- Nenhuma das specs 01 a 05.
 
 ## Riscos
 
@@ -50,10 +53,11 @@ Etapa 4 concluída. Os scripts de build, teste e instalação estão em `core/sc
 
 ## Próximos passos
 
-- Iniciar a redação dos manuais em `specs/to-do/spec-05-manuais-de-uso.md`.
+- Nenhuma spec pendente no ciclo 01 a 05.
 
 ## Mudanças recentes
 
+- Conclusão da Spec 05: manuais do usuário e do agente, com exemplos conferidos no binário release. Arquivo movido para `specs/done/spec-05-manuais-de-uso.md`.
 - `scripts/validation/validate-structure.ps1` e `validate-structure.sh` só rodam quando o usuário pede. Nova janela de chat e spec não autorizam essa execução.
 - Conclusão da Spec 04: scripts de produto, fixtures, instalação reversível e validação da árvore mínima. Relatório em `reports/2026-12-11-spec-04-validacao.md`.
 - Conclusão da Spec 03: CLI e servidor MCP via stdio, com 31 testes passando. Arquivo movido para `specs/done/spec-03-cli-e-servidor-mcp.md`.

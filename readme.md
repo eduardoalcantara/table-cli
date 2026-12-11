@@ -43,6 +43,8 @@ Detalhes de ambiente: ver `setup.md`, `tools-linux.md` e `tools-windows.md`.
 
 ## Documentação relacionada
 
+- Manual do usuário: `docs/MANUAL_USUARIO.md`
+- Manual do agente MCP: `docs/MANUAL_AGENTE_MCP.md`
 - Fluxo do agente: `flow.md`
 - Regras permanentes: `rules.md`
 - Regras de scripts: `rules-scripts.md`

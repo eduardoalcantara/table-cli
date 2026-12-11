@@ -4,6 +4,7 @@ Entrada nova no topo.
 
 ## 2026-12-11
 
+- Concluída a Spec 05 (`specs/done/spec-05-manuais-de-uso.md`): `docs/MANUAL_USUARIO.md` e `docs/MANUAL_AGENTE_MCP.md`, com exemplos de caixa e a troca MCP conferidos no binário release `0.1.0`.
 - Regra de governança: `scripts/validation/validate-structure.ps1` e `validate-structure.sh` só são executados quando o usuário pede. Nova janela de chat e spec não autorizam mais essa execução. Ajuste em `rules.md`, `flow.md` e `AGENTS.md`.
 - Concluída a Spec 04 (`specs/done/spec-04-scripts-produto-e-validacao.md`): scripts de build, teste e instalação reversível, fixtures de ponta a ponta e validação da árvore mínima. Relatório em `reports/2026-12-11-spec-04-validacao.md`. Os scripts Bash passaram em `bash -n` e não foram executados aqui porque a toolchain fixa o alvo Windows.
 - Concluída a Spec 03 (`specs/done/spec-03-cli-e-servidor-mcp.md`): CLI com flags de layout, cores, margens e persistência, e servidor MCP em stdio com a ferramenta `format_table`. `cargo test` com 31 testes aprovados.
