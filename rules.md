@@ -74,6 +74,6 @@ Detalhe: `scripts/readme.md`, `core/readme.md`, `core/scripts/readme.md`. UX com
 Detalhes em `rules-scripts.md`:
 
 - instalação com `--uninstall` reversível;
-- identificação em texto puro, sem cor e sem bordas;
+- cabeçalho desenhado pelo `table-cli`, sem tabela montada dentro do script;
 - menus numerados: `0` = não, `1` = sim, Enter = default;
 - modos `--quiet`, `--ssh`, `--force`, `--log` quando aplicável.

@@ -34,6 +34,43 @@ function Find-RepoRoot {
     }
 }
 
+function Get-TableCliPath {
+    param([string]$ProductRoot)
+    $command = Get-Command table-cli.exe -ErrorAction SilentlyContinue
+    if ($command) { return $command.Source }
+    $installed = Join-Path $env:LOCALAPPDATA 'table-cli\bin\table-cli.exe'
+    if (Test-Path -LiteralPath $installed) { return $installed }
+    $target = Join-Path $ProductRoot 'target'
+    if (Test-Path -LiteralPath $target) {
+        $found = Get-ChildItem -LiteralPath $target -Recurse -File -Filter table-cli.exe -ErrorAction SilentlyContinue |
+            Sort-Object LastWriteTime -Descending |
+            Select-Object -First 1
+        if ($found) { return $found.FullName }
+    }
+    return $null
+}
+
+function Show-ScriptHeader {
+    param([string]$ScriptName, [string]$Purpose, [string]$ProductRoot)
+    $exe = Get-TableCliPath $ProductRoot
+    if (-not $exe) {
+        Write-Error 'FAIL: table-cli.exe não encontrado para desenhar o cabeçalho'
+        exit 1
+    }
+    $payload = "| Campo | Valor |`n| --- | --- |`n| Script | $ScriptName |`n| Função | $Purpose |"
+    $previous = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
+    $lines = @(& $exe -i $payload --format md --style single --no-color --align left --width auto 2>&1)
+    $code = $LASTEXITCODE
+    $lines = @($lines | ForEach-Object { [string]$_ })
+    $ErrorActionPreference = $previous
+    if ($code -ne 0) {
+        Write-Error 'FAIL: table-cli.exe não desenhou o cabeçalho'
+        exit 1
+    }
+    foreach ($line in $lines) { Write-Host $line }
+}
+
 if ($Help) {
     Show-Usage
     exit 0
@@ -55,7 +92,7 @@ if (-not (Test-Path -LiteralPath $listPath -PathType Leaf)) {
     exit 1
 }
 
-Write-Host "validate-structure.ps1 — validar árvore mínima (min-tree.txt)"
+Show-ScriptHeader 'validate-structure.ps1' 'Confere a árvore mínima listada em min-tree.txt' (Join-Path $root 'core')
 Write-Host "Raiz: $root"
 Write-Host ""
 

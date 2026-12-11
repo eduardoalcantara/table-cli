@@ -6,7 +6,7 @@
 
 ## Resumo do estado atual
 
-Etapa 5 concluída. Os manuais do usuário e do agente estão em `docs/MANUAL_USUARIO.md` e `docs/MANUAL_AGENTE_MCP.md`. Os exemplos foram conferidos no binário release `0.1.0`. A `spec-05-manuais-de-uso.md` foi movida para `specs/done/`. O ciclo das specs 01 a 05 está concluído.
+Etapa 5 concluída. Os manuais do usuário e do agente estão em `docs/MANUAL_USUARIO.md` e `docs/MANUAL_AGENTE_MCP.md`. Os exemplos foram conferidos no binário release `0.1.0`. A `spec-05-manuais-de-uso.md` foi movida para `specs/done/`. O ciclo das specs 01 a 05 está concluído. O cabeçalho dos scripts passou a ser uma tabela desenhada pelo `table-cli`, sem caixa montada dentro do script.
 
 ## Tarefas concluídas
 
@@ -57,6 +57,7 @@ Etapa 5 concluída. Os manuais do usuário e do agente estão em `docs/MANUAL_US
 
 ## Mudanças recentes
 
+- Cabeçalho dos scripts: `rules-scripts.md` e o resumo em `rules.md` exigem que o script chame `table-cli.exe` (Windows) ou `table-cli` (Linux). `build`, `test`, `install` e `validate-structure` deixaram de imprimir o título em texto puro.
 - Conclusão da Spec 05: manuais do usuário e do agente, com exemplos conferidos no binário release. Arquivo movido para `specs/done/spec-05-manuais-de-uso.md`.
 - `scripts/validation/validate-structure.ps1` e `validate-structure.sh` só rodam quando o usuário pede. Nova janela de chat e spec não autorizam essa execução.
 - Conclusão da Spec 04: scripts de produto, fixtures, instalação reversível e validação da árvore mínima. Relatório em `reports/2026-12-11-spec-04-validacao.md`.

@@ -71,6 +71,50 @@ fail() {
     printf '%s\n' "$*" >&2
 }
 
+find_table_cli() {
+    local product_root="${1:-}" candidate
+    if command -v table-cli >/dev/null 2>&1; then
+        command -v table-cli
+        return 0
+    fi
+    if command -v table-cli.exe >/dev/null 2>&1; then
+        command -v table-cli.exe
+        return 0
+    fi
+    if [[ -x "${HOME}/.local/bin/table-cli" ]]; then
+        printf '%s\n' "${HOME}/.local/bin/table-cli"
+        return 0
+    fi
+    if [[ -n "${LOCALAPPDATA:-}" && -f "${LOCALAPPDATA}/table-cli/bin/table-cli.exe" ]]; then
+        printf '%s\n' "${LOCALAPPDATA}/table-cli/bin/table-cli.exe"
+        return 0
+    fi
+    if [[ -n "$product_root" && -d "$product_root/target" ]]; then
+        candidate="$(find "$product_root/target" -type f \( -name table-cli -o -name table-cli.exe \) ! -path '*/deps/*' -printf '%T@ %p\n' 2>/dev/null | sort -nr | head -n 1 | cut -d' ' -f2-)"
+        if [[ -n "$candidate" ]]; then
+            printf '%s\n' "$candidate"
+            return 0
+        fi
+    fi
+    return 1
+}
+
+show_header() {
+    local name="$1" purpose="$2" product_root="${3:-}" exe payload rendered line
+    if ! exe="$(find_table_cli "$product_root")"; then
+        fail 'FAIL: table-cli não encontrado para desenhar o cabeçalho'
+        exit 1
+    fi
+    payload="$(printf '| Campo | Valor |\n| --- | --- |\n| Script | %s |\n| Função | %s |' "$name" "$purpose")"
+    if ! rendered="$(env -u NO_COLOR "$exe" -i "$payload" --format md --style single --no-color --align left --width auto)"; then
+        fail 'FAIL: table-cli não desenhou o cabeçalho'
+        exit 1
+    fi
+    while IFS= read -r line; do
+        info "$line"
+    done <<< "$rendered"
+}
+
 find_product_root() {
     local dir parent
     dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -96,7 +140,7 @@ if ! ROOT="$(find_product_root)"; then
     exit 1
 fi
 
-info 'build.sh — compila o table-cli em modo release'
+show_header 'build.sh' 'Compila o table-cli em modo release' "$ROOT"
 info "Raiz do produto: $ROOT"
 
 if [[ "$FORCE" -eq 1 && -d "$ROOT/target" ]]; then
