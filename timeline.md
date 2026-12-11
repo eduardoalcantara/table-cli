@@ -4,6 +4,8 @@ Entrada nova no topo.
 
 ## 2026-12-11
 
+- Concluída a Spec 03 (`specs/done/spec-03-cli-e-servidor-mcp.md`): CLI com flags de layout, cores, margens e persistência, e servidor MCP em stdio com a ferramenta `format_table`. `cargo test` com 31 testes aprovados.
+- Detecção automática de formato: tabela só com pipes, sem vírgula, ponto-e-vírgula ou tab, é Markdown mesmo sem a linha `---`.
 - Concluída a Spec 02 (`specs/done/spec-02-parsers-e-renderizador.md`): parsers Markdown e CSV, detecção automática, quebra de linha, alinhamento, largura percentual, cores e renderizador ASCII. `cargo test` com 25 testes aprovados.
 - Cópia de trabalho do repositório criada em `D:\proj\infra-local\core\tool\table-cli` para o Cursor reabrir este chat a partir dessa pasta.
 - Renomeação do produto e utilitário de `ascii-table` para `table-cli`: atualizados `core/Cargo.toml`, código Rust (`Config::config_path()`), suite de testes unitários, specs (`spec-table-cli.md`, specs 01 a 05) e documentação raiz.

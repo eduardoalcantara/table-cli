@@ -1,3 +1,7 @@
-//! Módulo de servidor MCP (Model Context Protocol) via stdio JSON-RPC.
-//!
-//! A implementação completa do servidor MCP é realizada na Spec 03.
+//! Servidor MCP em stdio. `stdout` recebe só JSON-RPC; erros de transporte ficam fora daqui.
+
+mod protocol;
+mod server;
+
+pub use protocol::{handle_line, serve_text};
+pub use server::run_stdio;

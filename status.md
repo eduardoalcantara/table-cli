@@ -6,7 +6,7 @@
 
 ## Resumo do estado atual
 
-Etapa 2 concluída. Parsers de Markdown e CSV, detecção automática, quebra de linha, alinhamento, largura percentual, cores e renderizador ASCII estão em `/core` e cobertos por `cargo test` (25 testes). A `spec-02-parsers-e-renderizador.md` foi movida para `specs/done/`. Próxima etapa: `specs/to-do/spec-03-cli-e-servidor-mcp.md`.
+Etapa 3 concluída. A CLI e o servidor MCP via stdio estão em `/core`. `cargo test` passa 31 testes e `cargo build` termina sem avisos. A `spec-03-cli-e-servidor-mcp.md` foi movida para `specs/done/`. Próxima etapa: `specs/to-do/spec-04-scripts-produto-e-validacao.md`.
 
 ## Tarefas concluídas
 
@@ -30,10 +30,13 @@ Etapa 2 concluída. Parsers de Markdown e CSV, detecção automática, quebra de
   - Layout com crescimento automático, quebra por palavra, largura percentual e alinhamento na tela.
   - Cores de moldura e conteúdo, escopos `table` e `full-line`, e bordas simples e duplas.
   - 25 testes unitários passando em `cargo test`.
+- **Implementação completa da Spec 03 (`specs/done/spec-03-cli-e-servidor-mcp.md`)**:
+  - CLI com flags de entrada, layout, cores, margens, padding e persistência (`--save-config`, `--reset-config`, `--config-path`).
+  - Servidor MCP em stdio (`table-cli mcp` ou `--mcp`), com `initialize`, `ping`, `tools/list` e `tools/call` da ferramenta `format_table`.
+  - 31 testes passando em `cargo test`.
 
 ## Tarefas pendentes
 
-- Executar a implementação da Etapa 3 conforme `specs/to-do/spec-03-cli-e-servidor-mcp.md`.
 - Executar a implementação da Etapa 4 conforme `specs/to-do/spec-04-scripts-produto-e-validacao.md`.
 - Executar a redação dos manuais conforme `specs/to-do/spec-05-manuais-de-uso.md`.
 
@@ -44,10 +47,12 @@ Etapa 2 concluída. Parsers de Markdown e CSV, detecção automática, quebra de
 
 ## Próximos passos
 
-- Iniciar a implementação da `specs/to-do/spec-03-cli-e-servidor-mcp.md` (flags da CLI e servidor MCP via stdio).
+- Iniciar a implementação da `specs/to-do/spec-04-scripts-produto-e-validacao.md` (scripts de build, teste e instalação).
 
 ## Mudanças recentes
 
+- Conclusão da Spec 03: CLI e servidor MCP via stdio, com 31 testes passando. Arquivo movido para `specs/done/spec-03-cli-e-servidor-mcp.md`.
+- Detecção automática: linhas com `|` e sem delimitador CSV (`,`, `;` ou tab) passam a ser Markdown, para os exemplos da CLI sem a linha `---`.
 - Conclusão da Spec 02: parsers, layout, cores e renderizador ASCII, com 25 testes passando. Arquivo movido para `specs/done/spec-02-parsers-e-renderizador.md`.
 - Cópia de trabalho em `D:\proj\infra-local\core\tool\table-cli`, com o histórico deste chat religado a essa pasta no Cursor.
 - Conclusão da Spec 01: estrutura base em `/core`, domínio, persistência `Config` (padrão CDD) e 6 testes unitários passando com sucesso. Arquivo movido para `specs/done/spec-01-estrutura-base-core.md`.

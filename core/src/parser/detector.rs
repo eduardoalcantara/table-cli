@@ -13,9 +13,11 @@ pub fn parse_table(input: &str, format: TableFormat, delimiter: Option<char>) ->
 }
 
 pub fn detect_format(input: &str) -> TableFormat {
+    let sample: Vec<&str> = input.lines().take(30).collect();
     let mut saw_pipe = false;
     let mut saw_separator = false;
-    for line in input.lines().take(30) {
+    let mut pipe_rows = 0;
+    for line in &sample {
         let trimmed = line.trim();
         if !trimmed.contains('|') {
             continue;
@@ -25,12 +27,27 @@ pub fn detect_format(input: &str) -> TableFormat {
             saw_separator = true;
             break;
         }
+        if pipe_cells(trimmed) >= 2 {
+            pipe_rows += 1;
+        }
     }
     if saw_pipe && saw_separator {
-        TableFormat::Markdown
-    } else {
-        TableFormat::Csv
+        return TableFormat::Markdown;
     }
+    let sample_text = sample.join("\n");
+    let has_csv_delimiter = [',', ';', '\t'].iter().any(|delimiter| sample_text.contains(*delimiter));
+    if pipe_rows > 0 && !has_csv_delimiter {
+        return TableFormat::Markdown;
+    }
+    TableFormat::Csv
+}
+
+fn pipe_cells(line: &str) -> usize {
+    let trimmed = line.trim().trim_matches('|');
+    if trimmed.is_empty() {
+        return 0;
+    }
+    trimmed.split('|').count()
 }
 
 fn is_markdown_separator(line: &str) -> bool {
@@ -76,5 +93,15 @@ mod tests {
         assert_eq!(detect_format(csv), TableFormat::Csv);
         let table = parse_table(csv, TableFormat::Auto, None).unwrap();
         assert_eq!(table.rows[0].cells[0].content, "1");
+
+        let pipes = "|a|b|\n|1|2|";
+        assert_eq!(detect_format(pipes), TableFormat::Markdown);
+        let table = parse_table(pipes, TableFormat::Auto, None).unwrap();
+        assert!(table.header.is_none());
+        assert_eq!(table.rows[0].cells[0].content, "a");
+        assert_eq!(table.rows[1].cells[1].content, "2");
+
+        let mixed = "a,b|c\n1,2";
+        assert_eq!(detect_format(mixed), TableFormat::Csv);
     }
 }

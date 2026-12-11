@@ -96,12 +96,12 @@ Binário completo e integrado, executável como ferramenta CLI expressiva com pe
 
 ## Critérios de aceite
 
-- [ ] CLI aceita todas as opções de entrada, saída, estilo, layout (align/width/wrap), cores, margens e padding.
-- [ ] Comandos de configuração persistente (`--save-config`, `--reset-config`, `--config-path`) funcionam perfeitamente.
-- [ ] Subcomando `table-cli mcp` inicializa servidor JSON-RPC com suporte a todas as propriedades da ferramenta `format_table`.
-- [ ] `stdout` no modo MCP permanece estritamente reservado para JSON-RPC.
-- [ ] Bateria de testes automatizados de CLI e MCP executam com sucesso via `cargo test`.
-- [ ] Documentação de progresso atualizada em `status.md` e `timeline.md`.
+- [x] CLI aceita todas as opções de entrada, saída, estilo, layout (align/width/wrap), cores, margens e padding.
+- [x] Comandos de configuração persistente (`--save-config`, `--reset-config`, `--config-path`) funcionam perfeitamente.
+- [x] Subcomando `table-cli mcp` inicializa servidor JSON-RPC com suporte a todas as propriedades da ferramenta `format_table`.
+- [x] `stdout` no modo MCP permanece estritamente reservado para JSON-RPC.
+- [x] Bateria de testes automatizados de CLI e MCP executam com sucesso via `cargo test`.
+- [x] Documentação de progresso atualizada em `status.md` e `timeline.md`.
 
 ## Impacto
 
@@ -122,10 +122,10 @@ Binário completo e integrado, executável como ferramenta CLI expressiva com pe
 
 ## Validações
 
-- [ ] Teste CLI com alinhamento e largura: `cargo run --manifest-path core/Cargo.toml -- -i "|a|b|\n|1|2|" --align center --width 80%`.
-- [ ] Teste CLI com quebra de linha: `cargo run --manifest-path core/Cargo.toml -- -i "|id|desc|\n|1|texto longo repetido texto longo repetido|" --max-col-width 15`.
-- [ ] Teste de persistência: salvar preferências com `--save-config` e verificar leitura automática na próxima execução.
-- [ ] Teste MCP enviando via echo mensagens `initialize` e `tools/call` com parâmetros de alinhamento e quebra de linha.
+- [x] Teste CLI com alinhamento e largura: `cargo run --manifest-path core/Cargo.toml -- -i "|a|b|\n|1|2|" --align center --width 80%`.
+- [x] Teste CLI com quebra de linha: `cargo run --manifest-path core/Cargo.toml -- -i "|id|desc|\n|1|texto longo repetido texto longo repetido|" --max-col-width 15`.
+- [x] Teste de persistência: salvar preferências com `--save-config` e verificar leitura automática na próxima execução.
+- [x] Teste MCP enviando via echo mensagens `initialize` e `tools/call` com parâmetros de alinhamento e quebra de linha.
 
 ## Riscos
 

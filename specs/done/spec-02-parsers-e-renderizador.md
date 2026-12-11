@@ -24,6 +24,7 @@ Implementar os módulos de parsing para extração e normalização de tabelas (
 - Implementação do detector automático de formato (`core/src/parser/detector.rs`):
   - Heurística para inspecionar as primeiras linhas do texto de entrada.
   - Se contiver linhas com separadores de pipe (`|`) e linha de separador (`---`), classifica como `Markdown`.
+  - Linhas com `|` e sem `,`, `;` ou tab também são `Markdown`, mesmo sem a linha `---`.
   - Caso contrário, testa delimitadores típicos (`,`, `;`, `\t`) para classificar como `Csv`.
   - Mecanismo unificado `parse_table(input: &str, format: TableFormat, delimiter: Option<char>) -> Result<Table, ParseError>`.
 - Implementação do cálculo de largura e layout de colunas (`core/src/renderer/width.rs` e `layout.rs`):
@@ -127,4 +128,4 @@ Módulos de parsing e renderização finalizados e amplamente testados, capazes 
 
 ## Próxima spec
 
-- `specs/to-do/spec-03-cli-e-servidor-mcp.md`
+- `specs/done/spec-03-cli-e-servidor-mcp.md`

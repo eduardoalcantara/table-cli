@@ -7,7 +7,7 @@ Implementar a suite de scripts de produto em `core/scripts/` (build, teste e ins
 ## Dependências
 
 - Relação com `spec-root.md`: assegura que o produto possua scripts de manutenção e compilação em `core/scripts/` seguindo a regra da raiz vs produto.
-- Specs anteriores: `specs/to-do/spec-03-cli-e-servidor-mcp.md`.
+- Specs anteriores: `specs/done/spec-03-cli-e-servidor-mcp.md`.
 - Padrão de referência de scripts: `rules-scripts.md` e regras de instalação reversível.
 - Pré-requisitos técnicos: binário e testes implementados nas Specs 01, 02 e 03.
 

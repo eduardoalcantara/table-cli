@@ -139,10 +139,10 @@ Um binário em `/core/target/release/table-cli` capaz de formatar tabelas brutas
 
 1. `specs/done/spec-01-estrutura-base-core.md` (Concluída): Estrutura base do projeto Rust em `/core`, modelo de domínio, dependências (`textwrap`, `crossterm`, `dirs`, etc.) e módulo de configuração persistível (padrão CDD).
 2. `specs/done/spec-02-parsers-e-renderizador.md` (Concluída): Parsers (Markdown e CSV), cálculo de largura Unicode, quebra de linha inteligente (word wrap), alinhamento de tela (center/right/width%), motor de cores e renderizador ASCII.
-3. `specs/to-do/spec-03-cli-e-servidor-mcp.md`: Interface CLI com flags de layout/alinhamento/wrap/cor/config e servidor MCP via stdio com schema estendido para agentes de IA.
+3. `specs/done/spec-03-cli-e-servidor-mcp.md` (Concluída): Interface CLI com flags de layout/alinhamento/wrap/cor/config e servidor MCP via stdio com schema estendido para agentes de IA.
 4. `specs/to-do/spec-04-scripts-produto-e-validacao.md`: Scripts de produto em `core/scripts/` e validação completa.
 5. `specs/to-do/spec-05-manuais-de-uso.md`: Redação dos manuais de uso para o usuário humano e para o agente de IA após a implementação e testes do sistema.
 
 ## Próxima spec
 
-- `specs/to-do/spec-03-cli-e-servidor-mcp.md`
+- `specs/to-do/spec-04-scripts-produto-e-validacao.md`
