@@ -83,16 +83,16 @@ Módulos de parsing e renderização finalizados e amplamente testados, capazes 
 
 ## Critérios de aceite
 
-- [ ] Parser Markdown converte tabelas desalinhadas e descarta separadores `---`.
-- [ ] Parser CSV processa delimitadores variados (`,`, `;`, `\t`).
-- [ ] Auto-detecção identifica formato Markdown e CSV corretamente.
-- [ ] Quebra de linha (word wrap) divide células longas mantendo colunas e bordas perfeitamente alinhadas.
-- [ ] Alinhamento na tela (`left`, `center`, `right`) e largura percentual calculam espaços corretamente.
-- [ ] Cálculo de largura visual imune a tags ANSI e preciso com caracteres Unicode.
-- [ ] Suporte a cores de moldura (`frame_fg`, `frame_bg`) e conteúdo (`content_fg`, `content_bg`) nos escopos `Table` e `FullLine`.
-- [ ] Margens externas e padding interno horizontal personalizáveis.
-- [ ] Bateria de testes unitários passando em `cargo test`.
-- [ ] Documentação de progresso atualizada em `status.md` e `timeline.md`.
+- [x] Parser Markdown converte tabelas desalinhadas e descarta separadores `---`.
+- [x] Parser CSV processa delimitadores variados (`,`, `;`, `\t`).
+- [x] Auto-detecção identifica formato Markdown e CSV corretamente.
+- [x] Quebra de linha (word wrap) divide células longas mantendo colunas e bordas perfeitamente alinhadas.
+- [x] Alinhamento na tela (`left`, `center`, `right`) e largura percentual calculam espaços corretamente.
+- [x] Cálculo de largura visual imune a tags ANSI e preciso com caracteres Unicode.
+- [x] Suporte a cores de moldura (`frame_fg`, `frame_bg`) e conteúdo (`content_fg`, `content_bg`) nos escopos `Table` e `FullLine`.
+- [x] Margens externas e padding interno horizontal personalizáveis.
+- [x] Bateria de testes unitários passando em `cargo test`.
+- [x] Documentação de progresso atualizada em `status.md` e `timeline.md`.
 
 ## Impacto
 
@@ -117,9 +117,9 @@ Módulos de parsing e renderização finalizados e amplamente testados, capazes 
 
 ## Validações
 
-- [ ] `cargo test` executado em `/core` passando todos os testes de parsing, quebra de linha e renderização.
-- [ ] Teste de quebra de linha em célula com 100 caracteres e `--max-col-width 20`, conferindo a altura correta da linha e alinhamento de bordas.
-- [ ] Teste de centralização horizontal: conferir quantidade de espaços injetados à esquerda com base no tamanho do terminal.
+- [x] `cargo test` executado em `/core` passando todos os testes de parsing, quebra de linha e renderização.
+- [x] Teste de quebra de linha em célula com 100 caracteres e `--max-col-width 20`, conferindo a altura correta da linha e alinhamento de bordas.
+- [x] Teste de centralização horizontal: conferir quantidade de espaços injetados à esquerda com base no tamanho do terminal.
 
 ## Riscos
 

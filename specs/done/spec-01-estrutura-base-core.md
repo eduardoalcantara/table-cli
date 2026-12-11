@@ -108,4 +108,4 @@ Projeto Rust devidamente estruturado em `/core`, compilando com sucesso via `car
 
 ## Próxima spec
 
-- `specs/to-do/spec-02-parsers-e-renderizador.md`
+- `specs/done/spec-02-parsers-e-renderizador.md`

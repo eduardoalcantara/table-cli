@@ -7,7 +7,7 @@ Implementar a interface de linha de comando (CLI) via `clap` com suporte complet
 ## Dependências
 
 - Relação com `spec-root.md`: atende ao requisito arquitetural de uso inline, em scripts e como MCP para agentes.
-- Specs anteriores: `specs/to-do/spec-02-parsers-e-renderizador.md`.
+- Specs anteriores: `specs/done/spec-02-parsers-e-renderizador.md`.
 - Referência de padrão de configuração persistível: projeto CDD (`G:\Meu Drive\02_projects\os\linux_commands\cdd`).
 - Pré-requisitos técnicos: módulos de parsing, renderização, layout/wrap, cores e `Config` implementados e testados.
 

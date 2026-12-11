@@ -4,6 +4,7 @@ Entrada nova no topo.
 
 ## 2026-12-11
 
+- Concluída a Spec 02 (`specs/done/spec-02-parsers-e-renderizador.md`): parsers Markdown e CSV, detecção automática, quebra de linha, alinhamento, largura percentual, cores e renderizador ASCII. `cargo test` com 25 testes aprovados.
 - Cópia de trabalho do repositório criada em `D:\proj\infra-local\core\tool\table-cli` para o Cursor reabrir este chat a partir dessa pasta.
 - Renomeação do produto e utilitário de `ascii-table` para `table-cli`: atualizados `core/Cargo.toml`, código Rust (`Config::config_path()`), suite de testes unitários, specs (`spec-table-cli.md`, specs 01 a 05) e documentação raiz.
 - Concluída a implementação da Spec 01 (`specs/done/spec-01-estrutura-base-core.md`): estrutura base do projeto Rust em `/core`, entidades de domínio (`Table`, `Row`, `Cell`), persistência `Config` no padrão CDD (`dirs::config_dir()`) e 6 testes unitários aprovados em `cargo test`.

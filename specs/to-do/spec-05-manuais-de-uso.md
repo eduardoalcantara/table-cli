@@ -9,7 +9,7 @@ Redigir os manuais canônicos e exaustivos de uso do utilitário `table-cli` ap�
 - Relação com `spec-root.md`: cumpre o princípio fundacional de repositório documentado e operação sem ambiguidade.
 - Specs anteriores:
   - `specs/to-do/spec-01-estrutura-base-core.md` (concluída)
-  - `specs/to-do/spec-02-parsers-e-renderizador.md` (concluída)
+  - `specs/done/spec-02-parsers-e-renderizador.md` (concluída)
   - `specs/to-do/spec-03-cli-e-servidor-mcp.md` (concluída)
   - `specs/to-do/spec-04-scripts-produto-e-validacao.md` (concluída e testada)
 - Pré-requisitos técnicos: produto totalmente funcional e com suite de testes e relatório validados.

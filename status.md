@@ -6,7 +6,7 @@
 
 ## Resumo do estado atual
 
-Etapa 1 concluída com sucesso! Pacote Cargo `table-cli` criado em `/core`, entidades de domínio (`Table`, `Row`, `Cell`), structs de configuração de layout, cores e espaçamento, traits (`TableParser`, `TableRenderer`) e módulo de configuração persistente `Config` (padrão CDD com `dirs::config_dir()`) totalmente implementados e aprovados com 6 testes unitários em `cargo test`. A `spec-01-estrutura-base-core.md` foi movida para `specs/done/`. Repositório pronto para a Etapa 2 (`specs/to-do/spec-02-parsers-e-renderizador.md`).
+Etapa 2 concluída. Parsers de Markdown e CSV, detecção automática, quebra de linha, alinhamento, largura percentual, cores e renderizador ASCII estão em `/core` e cobertos por `cargo test` (25 testes). A `spec-02-parsers-e-renderizador.md` foi movida para `specs/done/`. Próxima etapa: `specs/to-do/spec-03-cli-e-servidor-mcp.md`.
 
 ## Tarefas concluídas
 
@@ -25,10 +25,14 @@ Etapa 1 concluída com sucesso! Pacote Cargo `table-cli` criado em `/core`, enti
   - Pacote e binário Cargo atualizados para `table-cli`.
   - Configuração persistente atualizada para pasta e arquivo `table-cli/table-cli.json`.
   - Specs, documentação e citações renomeadas de `ascii-table` para `table-cli`.
+- **Implementação completa da Spec 02 (`specs/done/spec-02-parsers-e-renderizador.md`)**:
+  - Parsers Markdown e CSV, com detecção automática e normalização de colunas.
+  - Layout com crescimento automático, quebra por palavra, largura percentual e alinhamento na tela.
+  - Cores de moldura e conteúdo, escopos `table` e `full-line`, e bordas simples e duplas.
+  - 25 testes unitários passando em `cargo test`.
 
 ## Tarefas pendentes
 
-- Executar a implementação da Etapa 2 conforme `specs/to-do/spec-02-parsers-e-renderizador.md`.
 - Executar a implementação da Etapa 3 conforme `specs/to-do/spec-03-cli-e-servidor-mcp.md`.
 - Executar a implementação da Etapa 4 conforme `specs/to-do/spec-04-scripts-produto-e-validacao.md`.
 - Executar a redação dos manuais conforme `specs/to-do/spec-05-manuais-de-uso.md`.
@@ -40,9 +44,10 @@ Etapa 1 concluída com sucesso! Pacote Cargo `table-cli` criado em `/core`, enti
 
 ## Próximos passos
 
-- Iniciar a implementação da `specs/to-do/spec-02-parsers-e-renderizador.md` (desenvolvimento dos parsers Markdown e CSV, cálculo de largura Unicode, motor de cores e renderizador ASCII).
+- Iniciar a implementação da `specs/to-do/spec-03-cli-e-servidor-mcp.md` (flags da CLI e servidor MCP via stdio).
 
 ## Mudanças recentes
 
+- Conclusão da Spec 02: parsers, layout, cores e renderizador ASCII, com 25 testes passando. Arquivo movido para `specs/done/spec-02-parsers-e-renderizador.md`.
 - Cópia de trabalho em `D:\proj\infra-local\core\tool\table-cli`, com o histórico deste chat religado a essa pasta no Cursor.
 - Conclusão da Spec 01: estrutura base em `/core`, domínio, persistência `Config` (padrão CDD) e 6 testes unitários passando com sucesso. Arquivo movido para `specs/done/spec-01-estrutura-base-core.md`.
