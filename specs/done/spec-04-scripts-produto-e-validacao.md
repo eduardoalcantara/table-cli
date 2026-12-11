@@ -65,14 +65,14 @@ Ambiente de build, teste e distribuição local 100% automatizado, com scripts d
 
 ## Critérios de aceite
 
-- [ ] `core/scripts/build.ps1` e `core/scripts/build.sh` compilam o produto em modo release com sucesso.
-- [ ] `core/scripts/test.ps1` e `core/scripts/test.sh` executam `cargo test` e validações com fixtures.
-- [ ] Testes de ponta a ponta cobrem word wrap, alinhamento na tela, estilização por cores, margens/padding e persistência de configuração.
-- [ ] `core/scripts/install.ps1` e `core/scripts/install.sh` instalam e desinstalam com `--uninstall` de forma comprovadamente reversível.
-- [ ] Identificação textual e suporte a `--quiet` e `--log` implementados conforme `rules-scripts.md`.
-- [ ] `scripts/validation/validate-structure.ps1` executado com status OK.
-- [ ] Relatório de validação criado em `reports/`.
-- [ ] Documentação atualizada em `status.md` e `timeline.md`.
+- [x] `core/scripts/build.ps1` e `core/scripts/build.sh` compilam o produto em modo release com sucesso.
+- [x] `core/scripts/test.ps1` e `core/scripts/test.sh` executam `cargo test` e validações com fixtures.
+- [x] Testes de ponta a ponta cobrem word wrap, alinhamento na tela, estilização por cores, margens/padding e persistência de configuração.
+- [x] `core/scripts/install.ps1` e `core/scripts/install.sh` instalam e desinstalam com `--uninstall` de forma comprovadamente reversível.
+- [x] Identificação textual e suporte a `--quiet` e `--log` implementados conforme `rules-scripts.md`.
+- [x] `scripts/validation/validate-structure.ps1` executado com status OK.
+- [x] Relatório de validação criado em `reports/`.
+- [x] Documentação atualizada em `status.md` e `timeline.md`.
 
 ## Impacto
 
@@ -100,10 +100,10 @@ Ambiente de build, teste e distribuição local 100% automatizado, com scripts d
 
 ## Validações
 
-- [ ] Executar `.\core\scripts\build.ps1` no Windows e verificar geração do binário.
-- [ ] Executar `.\core\scripts\test.ps1` e certificar saída 0 em todos os testes unitários e de integração.
-- [ ] Testar `.\core\scripts\install.ps1` seguido de `.\core\scripts\install.ps1 --uninstall`.
-- [ ] Executar `.\scripts\validation\validate-structure.ps1` confirmando integridade da árvore mínima.
+- [x] Executar `.\core\scripts\build.ps1` no Windows e verificar geração do binário.
+- [x] Executar `.\core\scripts\test.ps1` e certificar saída 0 em todos os testes unitários e de integração.
+- [x] Testar `.\core\scripts\install.ps1` seguido de `.\core\scripts\install.ps1 --uninstall`.
+- [x] Executar `.\scripts\validation\validate-structure.ps1` confirmando integridade da árvore mínima.
 
 ## Riscos
 

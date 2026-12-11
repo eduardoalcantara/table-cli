@@ -133,4 +133,4 @@ Binário completo e integrado, executável como ferramenta CLI expressiva com pe
 
 ## Próxima spec
 
-- `specs/to-do/spec-04-scripts-produto-e-validacao.md`
+- `specs/done/spec-04-scripts-produto-e-validacao.md`

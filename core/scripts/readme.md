@@ -36,7 +36,11 @@ Subpastas opcionais (quando fizer sentido): `automation/`, `maintenance/`, `boot
 
 | Script | Função |
 |---|---|
-| _(preencher ao criar o produto)_ | |
+| `build.ps1` / `build.sh` | Compila o binário release. Flags: `--quiet`/`-q`, `--force`/`-f`, `--log`, `--ssh`, `--help`. |
+| `test.ps1` / `test.sh` | Roda `cargo test` e os cenários de ponta a ponta com `core/tests/fixtures/`. Flags: `--quiet`/`-q`, `--log`, `--ssh`, `--help`. |
+| `install.ps1` / `install.sh` | Copia o binário release para a pasta local do usuário e desfaz com `--uninstall`. Flags: `--quiet`/`-q`, `--force`/`-f`, `--log`, `--ssh`, `--help`. |
+
+No Windows o destino é `%LOCALAPPDATA%\table-cli\bin`. No Linux, `~/.local/bin`. A desinstalação apaga só o binário, o manifesto e a entrada de PATH criada pelo próprio script. Com `--quiet` ou `--ssh`, a desinstalação exige `--force`. Na pergunta interativa, `1` confirma, `0` cancela e Enter vale `0`.
 
 ## Wrappers na raiz (opcional)
 

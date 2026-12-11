@@ -18,6 +18,12 @@ git clone <URL> && cd <repo>
 # Validar estrutura do template
 ./scripts/validation/validate-structure.sh
 
+# Produto table-cli
+./core/scripts/build.sh
+./core/scripts/test.sh
+./core/scripts/install.sh
+./core/scripts/install.sh --uninstall --force
+
 # Ver status git
 git status
 

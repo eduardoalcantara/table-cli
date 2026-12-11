@@ -19,6 +19,12 @@ cd <repo>
 # Validar estrutura do template
 .\scripts\validation\validate-structure.ps1
 
+# Produto table-cli
+.\core\scripts\build.ps1
+.\core\scripts\test.ps1
+.\core\scripts\install.ps1
+.\core\scripts\install.ps1 -Uninstall -Force
+
 # Ver status git
 git status
 

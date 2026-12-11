@@ -4,6 +4,8 @@ Entrada nova no topo.
 
 ## 2026-12-11
 
+- Regra de governança: `scripts/validation/validate-structure.ps1` e `validate-structure.sh` só são executados quando o usuário pede. Nova janela de chat e spec não autorizam mais essa execução. Ajuste em `rules.md`, `flow.md` e `AGENTS.md`.
+- Concluída a Spec 04 (`specs/done/spec-04-scripts-produto-e-validacao.md`): scripts de build, teste e instalação reversível, fixtures de ponta a ponta e validação da árvore mínima. Relatório em `reports/2026-12-11-spec-04-validacao.md`. Os scripts Bash passaram em `bash -n` e não foram executados aqui porque a toolchain fixa o alvo Windows.
 - Concluída a Spec 03 (`specs/done/spec-03-cli-e-servidor-mcp.md`): CLI com flags de layout, cores, margens e persistência, e servidor MCP em stdio com a ferramenta `format_table`. `cargo test` com 31 testes aprovados.
 - Detecção automática de formato: tabela só com pipes, sem vírgula, ponto-e-vírgula ou tab, é Markdown mesmo sem a linha `---`.
 - Concluída a Spec 02 (`specs/done/spec-02-parsers-e-renderizador.md`): parsers Markdown e CSV, detecção automática, quebra de linha, alinhamento, largura percentual, cores e renderizador ASCII. `cargo test` com 25 testes aprovados.

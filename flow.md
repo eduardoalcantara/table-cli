@@ -22,7 +22,7 @@ Um prompt → um modo: `explorar` | `implementar` | `corrigir` | `documentar` | 
 1. Identificar modo e escopo.
 2. Ler só o necessário (tabela acima).
 3. Executar só o escopo confirmado (sem refactor espontâneo).
-4. Validar ou declarar limitação (validação estrutural da árvore mínima só ao iniciar conversa em nova janela de chat ou sob pedido explícito do usuário).
+4. Validar ou declarar limitação. Não executar `scripts/validation/validate-structure.ps1` nem `scripts/validation/validate-structure.sh`, salvo pedido explícito do usuário.
 5. Atualizar `status.md` / `timeline.md` se material.
 6. Responder com dados mínimos + DoD.
 

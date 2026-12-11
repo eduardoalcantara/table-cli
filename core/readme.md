@@ -35,3 +35,7 @@ Governança do repositório (raiz: `spec-*`, `rules*`, `flow.md`, `AGENTS.md`), 
 A governança do repositório fica na raiz; o **produto** (incl. o mínimo operacional) fica em `/core`.
 
 Para sistemas com DB + API + web + mobile: **não** inventar o layout — promover a spec opcional para `specs/to-do/` e seguir o aceite dela.
+
+## Scripts do produto
+
+Build, teste e instalação estão em `core/scripts/`. O contrato de cada script está em `core/scripts/readme.md`.

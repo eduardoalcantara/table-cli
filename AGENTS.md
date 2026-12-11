@@ -9,7 +9,7 @@ Cursor, OpenCode e Codex leem este arquivo. Claude Code entra por `CLAUDE.md` (`
 - Não invente requisitos. Não extrapole o escopo confirmado.
 - Se faltar contexto, houver contradição ou escopo indefinido: pause e peça esclarecimento.
 - Não use `.prompt-status`. O mecanismo está desativado. Não crie, não leia e não atualize esse arquivo.
-- Validação estrutural da árvore mínima (`min-tree.txt`): executar somente quando o usuário pedir ou ao iniciar conversa em uma nova janela de chat.
+- Não execute `scripts/validation/validate-structure.ps1` nem `scripts/validation/validate-structure.sh`, salvo quando o usuário pedir explicitamente. Nova janela de chat, spec ou tarefa intermediária não autorizam essa execução.
 
 ## Onde está cada norma
 

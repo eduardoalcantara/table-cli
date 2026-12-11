@@ -6,7 +6,7 @@
 
 ## Resumo do estado atual
 
-Etapa 3 concluída. A CLI e o servidor MCP via stdio estão em `/core`. `cargo test` passa 31 testes e `cargo build` termina sem avisos. A `spec-03-cli-e-servidor-mcp.md` foi movida para `specs/done/`. Próxima etapa: `specs/to-do/spec-04-scripts-produto-e-validacao.md`.
+Etapa 4 concluída. Os scripts de build, teste e instalação estão em `core/scripts/`. No Windows, build, teste, instalação reversível e a árvore mínima passaram. A `spec-04-scripts-produto-e-validacao.md` foi movida para `specs/done/`. Próxima etapa: `specs/to-do/spec-05-manuais-de-uso.md`.
 
 ## Tarefas concluídas
 
@@ -14,7 +14,7 @@ Etapa 3 concluída. A CLI e o servidor MCP via stdio estão em `/core`. `cargo t
 - Remoção completa de regras e referências de CCIA a pedido do usuário.
 - Atualização de `spec-root.md` e `readme.md` com escopo completo do produto.
 - Elaboração e refinamento da spec macro `specs/to-do/spec-table-cli.md` e specs filhas (01 a 05).
-- Restrição de validação da árvore mínima apenas para pedidos explícitos ou nova janela de chat em `rules.md`, `flow.md` e `AGENTS.md`.
+- Restrição de validação da árvore mínima: `scripts/validation/validate-structure.ps1` e `validate-structure.sh` só rodam quando o usuário pede, em `rules.md`, `flow.md` e `AGENTS.md`.
 - **Implementação completa da Spec 01 (`specs/done/spec-01-estrutura-base-core.md`)**:
   - `core/Cargo.toml` configurado com `clap`, `serde`, `serde_json`, `dirs`, `csv`, `unicode-width`, `textwrap`, `crossterm` e `tempfile`.
   - Módulo `core/src/domain/` com entidades `Table`, `Row`, `Cell`, enums e structs de configuração (`LayoutConfig`, `ColorConfig`, `SpacingConfig`) e traits.
@@ -34,10 +34,13 @@ Etapa 3 concluída. A CLI e o servidor MCP via stdio estão em `/core`. `cargo t
   - CLI com flags de entrada, layout, cores, margens, padding e persistência (`--save-config`, `--reset-config`, `--config-path`).
   - Servidor MCP em stdio (`table-cli mcp` ou `--mcp`), com `initialize`, `ping`, `tools/list` e `tools/call` da ferramenta `format_table`.
   - 31 testes passando em `cargo test`.
+- **Implementação completa da Spec 04 (`specs/done/spec-04-scripts-produto-e-validacao.md`)**:
+  - `build`, `test` e `install` em PowerShell e Bash, com `--quiet`, `--force`, `--log` e `--uninstall`.
+  - Fixtures em `core/tests/fixtures/` e relatório em `reports/2026-12-11-spec-04-validacao.md`.
+  - `validate-structure.ps1` aprovado, com 59 itens.
 
 ## Tarefas pendentes
 
-- Executar a implementação da Etapa 4 conforme `specs/to-do/spec-04-scripts-produto-e-validacao.md`.
 - Executar a redação dos manuais conforme `specs/to-do/spec-05-manuais-de-uso.md`.
 
 ## Riscos
@@ -47,10 +50,12 @@ Etapa 3 concluída. A CLI e o servidor MCP via stdio estão em `/core`. `cargo t
 
 ## Próximos passos
 
-- Iniciar a implementação da `specs/to-do/spec-04-scripts-produto-e-validacao.md` (scripts de build, teste e instalação).
+- Iniciar a redação dos manuais em `specs/to-do/spec-05-manuais-de-uso.md`.
 
 ## Mudanças recentes
 
+- `scripts/validation/validate-structure.ps1` e `validate-structure.sh` só rodam quando o usuário pede. Nova janela de chat e spec não autorizam essa execução.
+- Conclusão da Spec 04: scripts de produto, fixtures, instalação reversível e validação da árvore mínima. Relatório em `reports/2026-12-11-spec-04-validacao.md`.
 - Conclusão da Spec 03: CLI e servidor MCP via stdio, com 31 testes passando. Arquivo movido para `specs/done/spec-03-cli-e-servidor-mcp.md`.
 - Detecção automática: linhas com `|` e sem delimitador CSV (`,`, `;` ou tab) passam a ser Markdown, para os exemplos da CLI sem a linha `---`.
 - Conclusão da Spec 02: parsers, layout, cores e renderizador ASCII, com 25 testes passando. Arquivo movido para `specs/done/spec-02-parsers-e-renderizador.md`.

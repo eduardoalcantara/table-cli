@@ -47,7 +47,7 @@ Em conflito: nível superior prevalece. Se irresolvido → pause e peça esclare
 ## Regras de validação
 
 - Validar o possível; não afirmar sucesso sem evidência; registrar o não validado.
-- **Validação estrutural do repositório (`validate-structure`)**: a checagem da árvore mínima (`min-tree.txt` via `scripts/validation/validate-structure.*`) deve ser executada **somente** quando o usuário pedir explicitamente ou ao iniciar uma conversa em uma nova janela de chat. Não rodar essa validação a cada turno ou tarefa intermediária por iniciativa própria.
+- **Validação estrutural do repositório:** não executar `scripts/validation/validate-structure.ps1` nem `scripts/validation/validate-structure.sh`, salvo quando o usuário pedir explicitamente. Abrir uma janela de chat, seguir uma spec ou cumprir uma tarefa intermediária não autoriza essa execução. A lista da árvore continua em `scripts/validation/min-tree.txt`.
 
 ## Regras de bloqueio
 

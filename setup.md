@@ -33,6 +33,24 @@ cd <NOME_DO_REPO>
 
 4. Coloque o essencial do produto em `/core`. Scripts de produto em `core/scripts/`. Scripts de repositório permanecem em `scripts/`.
 
+## Scripts do table-cli
+
+```powershell
+.\core\scripts\build.ps1
+.\core\scripts\test.ps1
+.\core\scripts\install.ps1
+.\core\scripts\install.ps1 --uninstall
+```
+
+```bash
+./core/scripts/build.sh
+./core/scripts/test.sh
+./core/scripts/install.sh
+./core/scripts/install.sh --uninstall
+```
+
+Flags comuns: `--quiet` (`-q`), `--force` (`-f`, obrigatório para desinstalar com `--quiet`), `--log <caminho>`. O detalhe está em `core/scripts/readme.md`.
+
 ## Variáveis de ambiente
 
 - Use `.env.example` (quando existir) como modelo.
